@@ -1,0 +1,17 @@
+.next/
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.pyc
+*.pyo
+*.pyd
+*.db
+backend/data/exports/*.pdf
+backend/data/uploads/*
+backend/data/indices/*
+!backend/data/uploads/.gitkeep
+!backend/data/indices/.gitkeep
+!backend/data/exports/.gitkeep

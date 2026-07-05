@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 33% 97%;
+  --foreground: 219 35% 14%;
+  --muted: 210 24% 92%;
+  --muted-foreground: 214 16% 41%;
+  --border: 214 24% 84%;
+  --card: 0 0% 100%;
+  --card-foreground: 219 35% 14%;
+  --primary: 195 84% 31%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 199 79% 94%;
+  --accent-foreground: 219 35% 14%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --ring: 195 84% 31%;
+  --success: 147 58% 35%;
+  --warning: 36 83% 47%;
+  --review: 223 68% 54%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(circle at top left, rgba(30, 148, 173, 0.12), transparent 36%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(247, 246, 241, 0.98)),
+    hsl(var(--background));
+  background-size:
+    auto,
+    auto,
+    auto;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.page-frame {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
